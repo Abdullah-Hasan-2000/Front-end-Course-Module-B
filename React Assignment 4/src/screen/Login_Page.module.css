@@ -1,0 +1,74 @@
+.mainContainer {
+    display: flex;
+    justify-content: center ;
+    width: 80%;
+    background: linear-gradient(135deg, #31A366 40%, white 40%);
+    height: 60vh;
+    margin-top: 10%;
+    column-gap: 20%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainContainer>div {
+    display: flex;
+    flex-direction: column;
+    
+    padding: 100px 0px 0px 50px;
+    width: 100%;
+    gap: 20px;
+}
+
+.leftContainer {
+    color: white;
+    padding-top: 50px !important;
+}
+
+.leftContainer h1 {
+    font-size: 60px;
+    font-weight: bolder;
+}
+
+.leftContainer span {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.rightContainer {
+    color: rgb(88, 88, 88);
+}
+
+.rightContainer h1 {
+    font-size: 40px;
+    font-weight: bolder;
+}
+
+.indicator {
+    color: red;
+}
+
+.forgotPassword a{
+    text-decoration: none;
+    color: #31A366;
+}
+
+.buttonContainer button {
+    padding: 10px 20px;
+    border: 1px solid #31A366;
+    color: #31A366;
+    background-color: white;
+    border-radius: 50px;
+}
+
+.buttonContainer button:hover {
+    background-color: lightgreen;
+    color: white;
+}
+
+.buttonContainer button:active {
+    background-color: #31A366;
+    color: white;
+}
+
+.rightContainerSignUp {
+    margin-top: 20px !important;
+}

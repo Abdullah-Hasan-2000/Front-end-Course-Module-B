@@ -1,0 +1,12 @@
+.inputContainer input{
+    border: 1px solid #31A366 ;
+    padding: 10px 20px;
+    border-radius: 40px;
+    
+}
+
+.inputContainer input:focus{
+    outline: none;
+    border: 1px solid #31A366;
+}
+
